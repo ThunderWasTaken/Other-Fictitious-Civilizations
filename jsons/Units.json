@@ -48,5 +48,54 @@
 		"cost": 9999,
 		"uniques": ["Can move after attacking", "Unbuildable", "Ignores terrain cost"],
 		"attackSound": "gdrAttack"
+	},
+	{
+		"name": "Acolyte",
+		"unitType": "Scout",
+		"uniqueTo": "The Assassin Syndicate",
+		"replaces": "Scout",
+		"movement": 2,
+		"strength": 5,
+		"cost": 25,
+		"requiredTech": "Agriculture",
+		"uniques": ["Invisible to non-adjacent units"],
+		"upgradesTo": "Sponsor",
+		"promotions": ["Ignore terrain cost"],
+		"attackSound": "nonmetalhit"
+	},
+	{
+		"name": "Sponsor",
+		"unitType": "Scout",
+		"uniqueTo": "The Assassin Syndicate",
+		"movement": 2,
+		"strength": 11,
+		"requiredTech": "Iron Working",
+		"uniques": ["Invisible to non-adjacent units"],
+		"upgradesTo": "Maestro",
+		"promotions": ["Ignore terrain cost"],
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Maestro",
+		"unitType": "Scout",
+		"uniqueTo": "The Assassin Syndicate",
+		"movement": 3,
+		"strength": 20,
+		"requiredTech": "Gunpowder",
+		"uniques": ["Invisible to non-adjacent units"],
+		"upgradesTo": "Overseer",
+		"promotions": ["Ignore terrain cost"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Overseer",
+		"unitType": "Scout",
+		"uniqueTo": "The Assassin Syndicate",
+		"movement": 3,
+		"strength": 40,
+		"requiredTech": "Replaceable Parts",
+		"uniques": ["Invisible to non-adjacent units"],
+		"promotions": ["Ignore terrain cost"],
+		"attackSound": "bombing"
 	}
 ]
