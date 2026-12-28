@@ -117,6 +117,36 @@
           "Freedom": 2,
           "Autocracy": 2,
           "Order": 9
+    }
+  },
+  {
+        "name": "The Red Council",
+      "culture": 5,
+      "faith": 2,
+      "food": 4,
+      "gold": 8,
+      "happiness": 3,
+      "production": 6,
+      "science": 8,
+      "military": 5,
+      "aggressive": 3,
+      "declareWar": 9,
+      "commerce": 4,
+      "diplomacy": 5,
+      "loyal": 2,
+      "expansion": 3,
+
+      "priorities": {
+          "Tradition": 5,
+          "Liberty": 4,
+          "Honor": 2,
+          "Commerce": 2,
+          "Patronage": 2,
+          "Piety": 2,
+          "Rationalism": 7,
+          "Freedom": 2,
+          "Autocracy": 8,
+          "Order": 5
       }
   }
 ]
