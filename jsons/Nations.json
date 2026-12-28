@@ -101,6 +101,32 @@
 		"innerColor": [255, 255, 255],
 		"uniqueName": "The Dark Emperor",
 		"uniques":["Comment [Summon the Dark Emperor Garmadon by building him!]", "Free [Garmadon] appears <upon constructing [Resurrect Garmadon]> <hidden from users>"]
-		"cities":["Sons of Garmadon Headquarters","Kryptarium Prison","Borg Tower","Sons of Garmadon Base","Oni Outpost","Dark Sanctuary","Oni's Den"]
+		"cities":["Sons of Garmadon Headquarters","Kryptarium Prison","Borg Tower","Sons of Garmadon Base","Oni Outpost","Dark Sanctuary","Oni's Den","Greyfang","Firstwave"]
+	},
+        {
+		"name": "The Assassin Syndicate",
+		"leaderName": "The Red Council",
+		"adjective": ["Assassin"],
+		"personality": "The Red Council",
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "The Red Council, leaders of the Assassin Syndicate. You created the Assassin Syndicate in Whitesummit many years ago, expanding the syndicate's operations across the War Seas while still remaining anonymous. Oh, the Red Council. Your acolytes require your guidance. Can you take down the people who threaten your syndicate? Can you strike fear into the hearts of every ruler to exist? Can you build a civilization that will stand the test of time?",
+
+		"declaringWar": "It is time to die.",
+		"attacked": "Your legacy will not be remembered.",
+		"defeated": "Impossible...",
+		"introduction": "Tread carefully, for any word or action can be your last.",
+
+		"neutralHello": "Salutations.",
+		"hateHello": "Hello.",
+
+		"tradeRequest": "We will both benefit from this deal.",
+
+		"outerColor": [46, 0, 0],
+		"innerColor": [255, 72, 72],
+		"uniqueName": "Blood Money",
+		"uniques":["Gain [10] [Gold] <upon defeating a [Military] unit>", "Gain [500] [Gold] <upon defeating a [Great Person] unit>"]
+		"cities":["Whitesummit","Makrinaos","Tiberia Outpost","Wind-Row Outpost","Skullcave","Bloodlet Hold","Visceria","Aortius","Rigor Mortis","Blackwind Field",
+			"Shadowfell","Darkened Hearth","Bastion Holdout"]
 	},
 ]
